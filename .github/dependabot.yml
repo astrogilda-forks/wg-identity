@@ -4,6 +4,9 @@ updates:
     directory: /conformance
     schedule:
       interval: weekly
+    groups:
+      conformance:
+        patterns: ["probity-records", "agent-evidence-verify"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
